@@ -6,7 +6,9 @@ The terminal creation function `create-terminal` takes three parameters: `group-
 Layer group are specified as a map. Each key is a `group-id` and each value is a map of options. Options must have these keys:
 
 `layers`: a sequence of layer identifiers. Keywords are encouraged, but not enforced.
+
 `columns`: the width of each layer.
+
 `rows`: the height of each layer.
 `pos`: the `[x y]` position of the layer in pixels. `[0 0]` is the default position.
 `font`: the layers of a group all use the same font.
