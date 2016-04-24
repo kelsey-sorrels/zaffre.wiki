@@ -1,4 +1,4 @@
-## Reference
+# Reference
 
 [OpenGl Terminal Options](https://github.com/aaron-santos/zaffre/wiki/OpenGl-Terminal-Options)
 
