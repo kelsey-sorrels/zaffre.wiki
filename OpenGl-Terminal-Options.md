@@ -1,10 +1,20 @@
+## `create-terminal` parameters
+
+The terminal creation function `create-terminal` takes three parameters: `group-map`, `opts`, and `f`.
+
 # Layer Groups
+Layer group are specified as a map. Each key is a `group-id` and each value is a map of options. Options must have these keys:
+
+`layers`: a sequence of layer identifiers. Keywords are encouraged, but not enforced.
+`columns`: the width of each layer.
+`rows`: the height of each layer.
+`pos`: the `[x y]` position of the layer in pixels. `[0 0]` is the default position.
+`font`: the layers of a group all use the same font.
+
+
 
 # Opts
 
-## `make-terminal` parameters
-
-The terminal creation function `make-terminal` takes two parameters: `layer-order` and `opts`.
 
 `layer-order` a vector of layer identifiers. The order specifies the ordering of layers from bottommost to topmost.
 Most often this will be a series of keywords like [:base :text :fx :ui].
