@@ -4,8 +4,8 @@
 ## Terminal interface
 
 ```clojure
+;; Methods suffixed with ! indicate a change of state within the terminal. refresh! and destroy! are not transaction-safe and must not be called from within a transaction.
 (defprotocol Terminal
-  "Methods suffixed with ! indicate a change of state within the terminal. refresh! and destroy! are not transaction-safe and must not be called from within a transaction."
   ;; Returns the arguments passed to create-terminal."
   (args [this] )
 
