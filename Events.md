@@ -24,7 +24,7 @@ However there may be cases when working directly with `core.async/sub` is prefer
 ###### :keypress
 Keypress messages are simply characters.
 
-# :mouse-down
+###### :mouse-down
 Mouse down messages are maps.
 
 Example:
@@ -37,7 +37,7 @@ Example:
 ```
 One `:mouse-down` message will be received for each layer group intersecting the mouse cursor. If using pub/sub you may find `clojure.core.async/filter<` useful to filter messages of a certain `:group-id`. Otherwise, be careful and remember to check the `:group-id` in the event handler if necessary.
 
-# :mouse-up
+###### :mouse-up
 Mouse up messages are maps.
 
 Example:
@@ -50,7 +50,7 @@ Example:
 ```
 Like `:mouse-down`, one `:mouse-up` message will be received for each layer group intersecting the mouse cursor. If using pub/sub you may find `clojure.core.async/filter<` useful to filter messages of a certain `:group-id`. Otherwise, be careful and remember to check the `:group-id` in the event handler if necessary.
 
-# :click
+###### :click
 Click messages are maps.
 
 Example:
@@ -65,7 +65,7 @@ Click messages are generated on mouse up for every (group,col,row) that matches 
 
 Like `:mouse-down` and `:mouse-up`, one `:click` message will be received for each layer group intersecting the mouse cursor. If using pub/sub you may find `clojure.core.async/filter<` useful to filter messages of a certain `:group-id`. Otherwise, be careful and remember to check the `:group-id` in the event handler if necessary.
 
-# :mouse-leave
+###### :mouse-leave
 
 Mouse leave messages are maps.
 
@@ -77,7 +77,7 @@ Example:
  :group-id :app}
 ```
 
-# :mouse-enter
+###### :mouse-enter
 
 Mouse enter messages are maps.
 
@@ -88,6 +88,6 @@ Example:
  :row 44
  :group-id :app}
 ```
-# :close
+###### :close
 
 The close message value is the keyword `:close`. Close messages are generated when the window is dismissed or `destroy!` is called on the terminal.
