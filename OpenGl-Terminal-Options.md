@@ -2,7 +2,7 @@
 
 The terminal creation function `create-terminal` takes three parameters: `group-map`, `opts`, and `f`.
 
-# Layer Groups
+###### Layer Groups
 Layer group are specified as a map. Each key is a `group-id` and each value is a map of options. Options must have these keys:
 
 `:layers`: a sequence of layer identifiers. Keywords are encouraged, but not enforced. Example `[:map :entities :ui]`.
@@ -15,7 +15,7 @@ Layer group are specified as a map. Each key is a `group-id` and each value is a
 
 `:font`: the layers of a group all use the same font.
 
-# Opts
+###### Opts
 Terminal options are specified as a map. Opts must have these keys:
 
 `screen-width`: width of the screen in pixels.
@@ -35,6 +35,6 @@ Opts may have these keys:
 
 A retro fx shader is included with Zaffre. See `examples.shaderfx` for its use or ideas on how to create your own.
 
-# Callback fn
+###### Callback fn
 
 The final parameter is a callback fn - `f` that takes a single parameter `terminal`. `f` is called in a separate thread.
